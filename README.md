@@ -32,21 +32,108 @@ slicers for anyone who wants to dig in.
 | Latest reporting month | November 2026 |
 | November 2026 transactions | 24.72 billion |
 
-What the data shows:
+## Insights
 
-- Volume grew from under one lakh transactions a month in mid-2016 to roughly 25 billion
-  a month by late 2026.
-- Growth percentages fell steadily as the base grew. That is a maturing payment rail,
-  not slowing adoption.
-- Average ticket size dropped sharply over the first two years and then settled near
-  ₹1,200 to ₹1,500. That curve is the signature of UPI moving from occasional large
-  transfers to everyday payments.
-- Volume and value do not move together month to month. The gap between the two is what
-  drives average ticket size.
-- The clearest shock in the series is March and April 2020. Both measures fall hard and
-  recover within months.
-- October 2026 (25.47 billion) was higher than November 2026 (24.72 billion), so the
-  latest month is not the peak month.
+### 1. Growth has decayed in a textbook curve, and the decay is remarkably smooth
+
+Average month-over-month volume growth by year:
+
+| Year | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Avg MoM growth | 48.9% | 13.2% | 6.7% | 5.1% | 6.4% | 4.7% | 3.8% | 2.9% | 2.3% | 1.3% |
+
+Every year except 2021 is lower than the one before it. That is not a slowdown in
+adoption, it is arithmetic: 1.3 per cent of 24 billion is 312 million extra transactions
+in a single month, around three quarters of everything UPI processed in the whole of
+2017 (429 million). Percentage growth is the wrong lens once the base is this large.
+
+### 2. Value now grows slower than volume, and that single crossover is the whole story
+
+Year-on-year growth, complete years only:
+
+| Year | Volume growth | Value growth | Gap |
+|---|---|---|---|
+| 2018 | 773.0% | 927.2% | value ahead |
+| 2019 | 188.0% | 213.6% | value ahead |
+| 2020 | 75.0% | 84.5% | value ahead |
+| 2021 | 105.2% | 111.3% | value ahead |
+| 2022 | 91.1% | 75.9% | **volume ahead** |
+| 2023 | 58.9% | 45.2% | volume ahead |
+| 2024 | 46.4% | 34.9% | volume ahead |
+| 2025 | 32.6% | 21.4% | volume ahead |
+
+2022 is the inflection point. Before it, each new year brought bigger payments as well as
+more of them. After it, transaction count pulls ahead of value every single year and the
+gap widens. People are not sending more money through UPI, they are sending it in more,
+smaller pieces. The 2026 year-to-date figures hold the pattern: volume up 23.6 per cent
+against the same eleven months of 2025, value up only 19.3 per cent.
+
+### 3. Average ticket size has fallen by a third since 2021
+
+| Year | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Nov 2026 |
+|---|---|---|---|---|---|---|---|---|---|
+| Average transaction | ₹1,563 | ₹1,703 | ₹1,794 | ₹1,848 | ₹1,701 | ₹1,555 | ₹1,433 | ₹1,313 | ₹1,260 |
+
+The peak was 2021 at ₹1,848. It has fallen every year since, down 29 per cent in four
+years. The early history is even more extreme: October 2016 averaged ₹4,857 a
+transaction, because at that point UPI was a handful of people moving real sums.
+
+A falling average here is a success signal, not a weakness. It is what happens when a
+rail moves from occasional transfers to buying tea. The number to watch is whether it
+stabilises around ₹1,200 or keeps sliding, because the second case changes the economics
+for everyone processing these payments.
+
+### 4. COVID cost two months, not a year
+
+| Month | Volume | MoM |
+|---|---|---|
+| Feb 2020 | 1.33 bn | +1.6% |
+| Mar 2020 | 1.25 bn | -6.0% |
+| Apr 2020 | 1.00 bn | **-19.8%** |
+| May 2020 | 1.23 bn | +23.5% |
+| Jun 2020 | 1.34 bn | +8.3% |
+
+April 2020 is the single worst month in the whole series. Volume was back above its
+pre-lockdown level within two months, and 2020 still closed 75 per cent up on 2019 at
+2.23 billion transactions in December. The shock is sharp and completely reversed, which
+tells you the drop was suppressed activity rather than lost users.
+
+### 5. The calendar matters more than anyone expects
+
+Average month-over-month volume growth by calendar month, 2021 onwards:
+
+| | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Avg MoM | +1.7% | **-3.5%** | **+14.9%** | -0.4% | +3.8% | +0.6% | +7.3% | +5.1% | +0.4% | **+8.8%** | -2.2% | +7.4% |
+
+Three patterns, consistent across six years:
+
+- **March is the biggest month, every year, by a wide margin.** That is the Indian
+  financial year end, when tax payments, settlements and business transfers land.
+- **October spikes, November falls back.** Festive season spending, then the hangover.
+- **February always drops.** It has 28 days. Any month-over-month comparison that ignores
+  day count will read February as a decline when daily activity may have risen.
+
+This is why a month-over-month number on its own is close to meaningless for UPI, and why
+the three-month rolling average in this project exists.
+
+### 6. Where it actually stands
+
+| Milestone | Reached |
+|---|---|
+| First 1 billion month | Oct 2019 |
+| First 5 billion month | Mar 2022 |
+| First 10 billion month | Aug 2023 |
+| First 20 billion month | Aug 2025 |
+
+1 to 5 billion took 29 months. 5 to 10 took 17. 10 to 20 took 24. The doubling time
+stopped shrinking around 2023.
+
+Through 2026 monthly volume has oscillated between 20.4 and 25.5 billion with an average
+month-over-month change of 1.3 per cent. The peak month is October 2026 at 25.47 billion,
+and November fell back 2.95 per cent to 24.72 billion. At this point the month-to-month
+movement is mostly calendar effects around a slow upward drift, which is what a mature
+rail looks like.
 
 ## Tech stack
 
@@ -284,15 +371,6 @@ go to Home, Transform data, Data source settings and repoint the query at your l
 Monthly UPI transaction statistics published by the National Payments Corporation of
 India (NPCI). Check NPCI's terms before redistributing the raw data, and keep anything
 you are not permitted to republish out of the repo.
-
-## Next steps
-
-- Automate the monthly data collection
-- Add a scheduled refresh workflow
-- Move the pipeline to cloud storage
-- Rebuild the model in Microsoft Fabric
-- Add anomaly detection for unusual monthly growth
-- Generate an automated monthly UPI performance report
 
 ## About
 
