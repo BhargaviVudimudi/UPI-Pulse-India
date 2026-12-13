@@ -204,9 +204,39 @@ The notebook produces eight charts, saved to [`visuals/`](visuals/):
 | `07_rolling_3m_growth.png` | Three-month rolling growth |
 | `08_annual_growth.png` | Annual growth |
 
-[`visuals/original-screenshots/`](visuals/original-screenshots/) holds the original
-captures of the same charts taken live in VS Code during the analysis, showing the code
-and the output together.
+## The analysis as it was built
+
+The exports above are the clean versions. Below are the original captures taken while the
+analysis was being written in VS Code, with the Pandas and Matplotlib code sitting right
+above each output.
+
+**Monthly transaction volume**
+
+![Monthly UPI transaction growth in VS Code](visuals/original-screenshots/01-monthly-volume-growth.png)
+
+**Top 10 months by growth**
+
+![Top 10 months with highest UPI growth in VS Code](visuals/original-screenshots/02-top10-growth-months.png)
+
+**Average transaction value**
+
+![Monthly average UPI transaction value in VS Code](visuals/original-screenshots/03-avg-transaction-value.png)
+
+**Volume against value growth, full period**
+
+![UPI transaction volume vs value growth in VS Code](visuals/original-screenshots/04-volume-vs-value-growth-full.png)
+
+**Volume against value growth, 2018 onwards**
+
+![UPI volume vs value growth 2018 onwards in VS Code](visuals/original-screenshots/05-volume-vs-value-growth-2018.png)
+
+**Three-month rolling growth**
+
+![UPI three-month average growth trends in VS Code](visuals/original-screenshots/08-rolling-3m-growth-full.png)
+
+**Annual growth**
+
+![Annual UPI transaction growth in VS Code](visuals/original-screenshots/07-annual-growth.png)
 
 ## Repository structure
 
