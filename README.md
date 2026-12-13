@@ -216,6 +216,10 @@ The notebook produces eight charts, saved to [`visuals/`](visuals/):
 | `07_rolling_3m_growth.png` | Three-month rolling growth |
 | `08_annual_growth.png` | Annual growth |
 
+[`visuals/original-screenshots/`](visuals/original-screenshots/) holds the original
+captures of the same charts taken live in VS Code during the analysis, showing the code
+and the output together.
+
 ## Repository structure
 
 ```
@@ -231,6 +235,7 @@ UPI-Pulse-India/
 ├── powerbi/
 │   └── UPI Analysis.pbix
 ├── visuals/                              Matplotlib chart exports
+│   └── original-screenshots/             live VS Code captures from the analysis
 ├── images/                               Power BI screenshots
 ├── documentation/
 │   └── data_dictionary.md
