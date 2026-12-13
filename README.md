@@ -63,23 +63,11 @@ What the data shows:
 
 ## Architecture
 
-```
-NPCI monthly UPI data
-        |
-Python collection and processing
-        |
-Pandas cleaning and validation
-        |
-Feature engineering and exploratory analysis
-        |
-Analysis-ready CSV  (125 rows, 12 columns)
-        |
-Power BI: Power Query
-        |
-Power BI: star schema and DAX measures
-        |
-UPI Pulse India dashboard
-```
+![Tech stack and end-to-end project flow](documentation/project-architecture.png)
+
+Six stages: NPCI monthly data, development in Python and Jupyter, cleaning and
+validation with Pandas, feature engineering and exploratory analysis, handoff to Power BI
+through an analysis-ready CSV, and the dashboard itself.
 
 ## Data quality checks
 
@@ -238,7 +226,8 @@ UPI-Pulse-India/
 │   └── original-screenshots/             live VS Code captures from the analysis
 ├── images/                               Power BI screenshots
 ├── documentation/
-│   └── data_dictionary.md
+│   ├── data_dictionary.md
+│   └── project-architecture.png
 ├── README.md
 ├── requirements.txt
 └── .gitignore
